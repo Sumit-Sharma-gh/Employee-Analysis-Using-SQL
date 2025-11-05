@@ -1,0 +1,201 @@
+﻿employee_id,first_name,last_name,gender,job_title,hire_date,salary,commission,department_id,department_name,location,manager_id
+E001,Neha,Pandey,M,Project Lead,2024-09-28,20377,0,D06,Operations,Mumbai,E194
+E002,Anjali,Singh,M,HR Executive,2024-04-03,60061,6090,D05,Marketing,Lucknow,E073
+E003,Divya,Chopra,F,Accountant,2021-10-07,42403,0,D02,HR,Delhi,E091
+E004,Priya,Nair,F,Accountant,2015-09-08,93387,0,D03,Finance,Kolkata,E168
+E005,Manish,Joshi,M,Data Analyst,2013-06-03,50491,3901,D06,Operations,Mumbai,E171
+E006,Pooja,Bansal,F,Data Analyst,2010-09-23,31122,5779,D07,Admin,Hyderabad,E043
+E007,Priya,Chopra,F,Admin Assistant,2022-11-20,91500,3973,D06,Operations,Patna,E104
+E008,Sumit,Joshi,F,Admin Assistant,2014-01-05,115632,0,D06,Operations,Jaipur,E049
+E009,Sumit,Nair,F,Operations Officer,2024-08-27,99275,0,D02,HR,Bengaluru,E089
+E010,Arjun,Verma,F,Project Lead,2011-07-28,73247,0,D02,HR,Lucknow,E141
+E011,Manish,Reddy,F,Software Engineer,2025-06-11,103524,0,D04,Sales,Jaipur,E165
+E012,Sanjay,Patel,M,Project Lead,2024-01-23,78254,6245,D02,HR,Kolkata,E101
+E013,Ravi,Das,M,Admin Assistant,2020-03-23,22732,7005,D03,Finance,Hyderabad,E188
+E014,Sanjay,Gupta,F,HR Executive,2013-07-17,102884,9586,D07,Admin,Delhi,E038
+E015,Manish,Das,F,IT Manager,2015-01-08,116397,9949,D02,HR,Jaipur,E167
+E016,Komal,Patel,F,Admin Assistant,2012-06-24,109578,0,D01,IT,Kolkata,E096
+E017,Sanjay,Sharma,M,Operations Officer,2020-12-05,65304,1271,D07,Admin,Delhi,E035
+E018,Manish,Verma,M,IT Manager,2025-08-16,74233,9060,D04,Sales,Chennai,E146
+E019,Neha,Bansal,F,Accountant,2018-11-10,95416,0,D07,Admin,Patna,E136
+E020,Pooja,Yadav,F,HR Executive,2022-12-13,69043,0,D02,HR,Mumbai,E180
+E021,Manish,Singh,F,Operations Officer,2019-02-15,94438,0,D07,Admin,Mumbai,E044
+E022,Sneha,Pandey,M,Data Analyst,2020-05-27,114742,2745,D05,Marketing,Lucknow,E061
+E023,Rahul,Pandey,F,Sales Manager,2013-02-26,41730,0,D07,Admin,Patna,E182
+E024,Divya,Sharma,F,Admin Assistant,2011-08-30,42520,0,D02,HR,Pune,E073
+E025,Divya,Verma,M,Operations Officer,2019-12-07,73395,0,D03,Finance,Lucknow,E090
+E026,Neha,Chopra,M,Data Analyst,2020-12-07,99196,4683,D03,Finance,Chennai,E037
+E027,Anjali,Patel,M,HR Executive,2021-05-13,57756,1740,D02,HR,Bengaluru,E139
+E028,Sanjay,Mehta,M,Marketing Analyst,2015-04-15,64704,4053,D04,Sales,Chennai,E136
+E029,Vikram,Pandey,F,HR Executive,2021-09-20,56180,2304,D01,IT,Jaipur,E004
+E030,Amit,Chopra,M,Accountant,2017-11-02,119870,2610,D04,Sales,Lucknow,E064
+E031,Pooja,Bansal,M,IT Manager,2015-09-11,82277,0,D06,Operations,Chennai,E002
+E032,Arjun,Patel,M,IT Manager,2019-09-12,84316,5858,D04,Sales,Kolkata,E043
+E033,Komal,Joshi,M,Data Analyst,2022-12-12,110487,0,D02,HR,Delhi,E101
+E034,Sumit,Pandey,M,Operations Officer,2019-08-12,103085,1442,D03,Finance,Bengaluru,E044
+E035,Vikram,Gupta,M,Admin Assistant,2025-06-18,69206,4661,D06,Operations,Bengaluru,E075
+E036,Rahul,Gupta,F,Sales Manager,2021-03-04,98332,0,D04,Sales,Bengaluru,E197
+E037,Arjun,Joshi,F,Operations Officer,2012-07-14,86491,8356,D05,Marketing,Kolkata,E025
+E038,Amit,Sharma,F,Admin Assistant,2020-01-07,62244,2958,D02,HR,Delhi,E134
+E039,Sneha,Yadav,F,Accountant,2012-05-10,71489,0,D03,Finance,Mumbai,E157
+E040,Manish,Chopra,M,HR Executive,2014-03-14,63823,7728,D04,Sales,Lucknow,E153
+E041,Pooja,Mehta,M,IT Manager,2014-05-29,57781,0,D01,IT,Hyderabad,E086
+E042,Komal,Singh,F,Sales Manager,2016-04-04,83715,0,D01,IT,Mumbai,E026
+E043,Arjun,Joshi,F,Accountant,2021-04-02,60891,0,D06,Operations,Chennai,E128
+E044,Manish,Chopra,F,Marketing Analyst,2020-10-26,109922,0,D07,Admin,Lucknow,E079
+E045,Amit,Joshi,M,IT Manager,2020-09-23,29682,9860,D07,Admin,Jaipur,E073
+E046,Divya,Kumar,M,Data Analyst,2016-08-02,62173,8037,D02,HR,Pune,E008
+E047,Sneha,Kumar,M,IT Manager,2015-05-23,99048,3803,D07,Admin,Lucknow,E150
+E048,Anjali,Bansal,M,Project Lead,2018-10-09,29676,0,D01,IT,Delhi,E052
+E049,Komal,Nair,M,Data Analyst,2012-04-09,44147,6105,D01,IT,Delhi,E183
+E050,Anjali,Bansal,F,IT Manager,2025-01-28,112150,0,D02,HR,Delhi,E093
+E051,Pooja,Gupta,M,Marketing Analyst,2013-08-31,93528,0,D03,Finance,Lucknow,E087
+E052,Priya,Mehta,M,Project Lead,2020-10-09,24842,1149,D01,IT,Lucknow,E036
+E053,Vikram,Chopra,M,Project Lead,2025-07-05,78818,0,D01,IT,Hyderabad,E115
+E054,Manish,Verma,M,Operations Officer,2019-08-01,75810,5036,D02,HR,Chennai,E100
+E055,Priya,Gupta,F,Admin Assistant,2021-05-06,105719,7220,D03,Finance,Mumbai,E090
+E056,Komal,Nair,M,Operations Officer,2015-03-06,50426,0,D01,IT,Hyderabad,E176
+E057,Amit,Sharma,M,Project Lead,2022-09-16,66594,9481,D02,HR,Bengaluru,E064
+E058,Sneha,Joshi,F,Software Engineer,2023-01-21,94952,0,D01,IT,Chennai,E140
+E059,Pooja,Sharma,F,Project Lead,2012-07-05,70150,6154,D04,Sales,Jaipur,E139
+E060,Priya,Pandey,F,Marketing Analyst,2023-09-30,27860,5692,D07,Admin,Patna,E169
+E061,Amit,Chopra,F,Admin Assistant,2018-08-25,74479,0,D06,Operations,Hyderabad,E171
+E062,Sumit,Yadav,F,Admin Assistant,2020-01-31,79457,0,D05,Marketing,Delhi,E056
+E063,Rahul,Yadav,M,IT Manager,2019-03-16,95826,3597,D03,Finance,Jaipur,E157
+E064,Ravi,Singh,M,IT Manager,2011-08-17,48445,0,D02,HR,Delhi,E193
+E065,Sumit,Joshi,F,HR Executive,2023-03-24,74056,3296,D01,IT,Patna,E127
+E066,Vikram,Yadav,M,Data Analyst,2018-01-02,64629,0,D04,Sales,Hyderabad,E134
+E067,Komal,Das,F,IT Manager,2025-08-05,27927,0,D02,HR,Hyderabad,E190
+E068,Vikram,Sharma,M,Admin Assistant,2023-02-20,67010,0,D03,Finance,Bengaluru,E163
+E069,Sumit,Pandey,F,Sales Manager,2014-05-16,80451,8239,D02,HR,Pune,E004
+E070,Arjun,Patel,M,Accountant,2022-09-07,92129,0,D02,HR,Bengaluru,E011
+E071,Vikram,Kumar,M,Software Engineer,2021-10-20,77295,6463,D02,HR,Lucknow,E022
+E072,Amit,Yadav,M,HR Executive,2022-10-11,28562,4135,D05,Marketing,Hyderabad,E027
+E073,Sumit,Das,F,Operations Officer,2017-11-27,100850,6249,D02,HR,Kolkata,E011
+E074,Neha,Nair,F,HR Executive,2015-08-09,21090,1433,D03,Finance,Pune,E150
+E075,Pooja,Kumar,F,HR Executive,2021-01-11,32816,0,D04,Sales,Pune,E105
+E076,Komal,Sharma,F,Data Analyst,2015-02-11,73578,3592,D02,HR,Hyderabad,E101
+E077,Sumit,Kumar,M,Accountant,2019-08-02,100148,8354,D02,HR,Chennai,E186
+E078,Vikram,Patel,M,Operations Officer,2023-04-27,61214,5034,D05,Marketing,Pune,E097
+E079,Manish,Chopra,M,Operations Officer,2013-08-24,60827,6922,D05,Marketing,Jaipur,E043
+E080,Sneha,Kumar,F,Sales Manager,2010-09-17,83159,0,D02,HR,Lucknow,E047
+E081,Amit,Pandey,M,Data Analyst,2023-12-25,60182,0,D03,Finance,Lucknow,E121
+E082,Pooja,Verma,F,Admin Assistant,2014-08-22,87429,0,D04,Sales,Kolkata,E013
+E083,Arjun,Yadav,M,Software Engineer,2025-02-15,52422,0,D05,Marketing,Mumbai,E175
+E084,Arjun,Patel,F,Sales Manager,2015-10-01,53694,4394,D05,Marketing,Pune,E072
+E085,Sumit,Singh,M,Sales Manager,2018-07-07,91713,0,D07,Admin,Bengaluru,E096
+E086,Rahul,Mehta,M,Software Engineer,2018-02-23,107668,0,D07,Admin,Lucknow,E039
+E087,Priya,Singh,F,Sales Manager,2022-01-09,119765,0,D04,Sales,Bengaluru,E155
+E088,Amit,Pandey,F,Project Lead,2013-11-17,21701,0,D02,HR,Patna,E154
+E089,Anjali,Das,F,Software Engineer,2025-09-29,68043,2250,D04,Sales,Delhi,E006
+E090,Manish,Pandey,M,Accountant,2020-01-28,117747,4421,D03,Finance,Delhi,E011
+E091,Amit,Mehta,F,IT Manager,2013-11-18,20577,7604,D06,Operations,Patna,E105
+E092,Rahul,Sharma,M,Operations Officer,2023-04-15,92452,0,D01,IT,Jaipur,E083
+E093,Manish,Gupta,F,Admin Assistant,2011-05-06,75645,9063,D04,Sales,Chennai,E023
+E094,Manish,Singh,F,IT Manager,2013-03-21,25156,0,D04,Sales,Bengaluru,E004
+E095,Neha,Gupta,F,Marketing Analyst,2016-08-02,52170,0,D05,Marketing,Hyderabad,E021
+E096,Sumit,Joshi,F,IT Manager,2018-08-01,86688,0,D01,IT,Kolkata,E037
+E097,Ravi,Singh,F,HR Executive,2010-06-02,51231,0,D04,Sales,Lucknow,E018
+E098,Sumit,Joshi,F,HR Executive,2023-08-28,110170,0,D06,Operations,Chennai,E099
+E099,Divya,Reddy,M,Data Analyst,2014-11-26,114674,0,D06,Operations,Lucknow,E106
+E100,Divya,Gupta,M,Marketing Analyst,2021-06-02,35616,10000,D05,Marketing,Bengaluru,E175
+E101,Sanjay,Chopra,F,Operations Officer,2016-07-08,85880,6240,D03,Finance,Hyderabad,E121
+E102,Vikram,Kumar,M,Data Analyst,2010-08-12,105197,2767,D03,Finance,Delhi,E062
+E103,Amit,Reddy,F,Admin Assistant,2018-11-26,68253,3451,D02,HR,Kolkata,E048
+E104,Ravi,Gupta,F,Operations Officer,2013-06-02,98121,0,D04,Sales,Hyderabad,E111
+E105,Vikram,Patel,F,Project Lead,2012-05-14,86082,0,D05,Marketing,Jaipur,E195
+E106,Arjun,Patel,F,Accountant,2010-01-05,119299,0,D02,HR,Pune,E008
+E107,Vikram,Joshi,M,Data Analyst,2013-08-20,24564,0,D03,Finance,Lucknow,E049
+E108,Sneha,Reddy,F,Project Lead,2016-02-05,68312,4272,D05,Marketing,Jaipur,E123
+E109,Pooja,Yadav,M,Sales Manager,2015-06-19,51683,0,D04,Sales,Jaipur,E018
+E110,Manish,Chopra,F,Data Analyst,2022-07-07,21152,5080,D07,Admin,Delhi,E194
+E111,Sneha,Das,M,IT Manager,2011-03-17,112591,0,D07,Admin,Jaipur,E168
+E112,Rahul,Patel,F,Software Engineer,2013-11-25,117296,0,D03,Finance,Jaipur,E002
+E113,Ravi,Kumar,F,Project Lead,2011-11-17,33558,2739,D07,Admin,Jaipur,E156
+E114,Manish,Gupta,F,Sales Manager,2023-10-16,51700,0,D06,Operations,Chennai,E115
+E115,Manish,Joshi,M,Accountant,2024-10-18,110492,0,D07,Admin,Patna,E112
+E116,Divya,Bansal,F,Marketing Analyst,2023-06-03,50324,9608,D07,Admin,Kolkata,E195
+E117,Anjali,Yadav,F,Accountant,2019-02-28,30468,0,D03,Finance,Patna,E174
+E118,Sneha,Kumar,F,Operations Officer,2012-12-17,61531,0,D01,IT,Jaipur,E080
+E119,Priya,Bansal,F,Marketing Analyst,2018-09-25,85339,1603,D02,HR,Chennai,E103
+E120,Arjun,Nair,F,IT Manager,2017-10-27,23877,6382,D07,Admin,Jaipur,E106
+E121,Divya,Verma,F,Data Analyst,2018-04-23,53742,1556,D05,Marketing,Mumbai,E007
+E122,Pooja,Verma,M,Accountant,2024-07-07,53763,6480,D06,Operations,Bengaluru,E148
+E123,Pooja,Yadav,M,Data Analyst,2015-03-19,97207,6320,D02,HR,Mumbai,E059
+E124,Komal,Patel,F,Data Analyst,2014-12-30,38746,0,D01,IT,Bengaluru,E035
+E125,Ravi,Singh,M,IT Manager,2011-12-16,94363,7514,D05,Marketing,Kolkata,E181
+E126,Sanjay,Kumar,F,HR Executive,2018-04-09,82377,0,D07,Admin,Pune,E132
+E127,Komal,Reddy,F,Software Engineer,2020-12-24,100410,5232,D06,Operations,Hyderabad,E090
+E128,Ravi,Verma,F,Software Engineer,2019-02-12,99283,9044,D02,HR,Patna,E157
+E129,Anjali,Sharma,F,Marketing Analyst,2016-09-03,101323,0,D01,IT,Kolkata,E082
+E130,Pooja,Verma,M,Marketing Analyst,2015-01-31,22669,0,D03,Finance,Jaipur,E194
+E131,Priya,Reddy,F,IT Manager,2013-09-28,98566,2957,D03,Finance,Lucknow,E189
+E132,Komal,Pandey,M,Accountant,2016-03-08,23858,0,D02,HR,Kolkata,E057
+E133,Divya,Nair,F,Project Lead,2023-09-16,72957,0,D01,IT,Delhi,E040
+E134,Sneha,Nair,M,Accountant,2020-08-06,26794,0,D07,Admin,Jaipur,E147
+E135,Pooja,Mehta,F,IT Manager,2012-01-11,67214,5790,D07,Admin,Chennai,E150
+E136,Neha,Mehta,F,Operations Officer,2017-07-26,50976,0,D04,Sales,Delhi,E177
+E137,Vikram,Bansal,F,Operations Officer,2015-09-11,30399,2550,D02,HR,Chennai,E082
+E138,Priya,Gupta,M,Data Analyst,2011-08-22,59765,8976,D04,Sales,Jaipur,E020
+E139,Sneha,Das,M,Accountant,2023-12-15,22380,8672,D01,IT,Hyderabad,E171
+E140,Sanjay,Reddy,F,Marketing Analyst,2015-03-25,83519,1898,D02,HR,Delhi,E066
+E141,Vikram,Das,M,Admin Assistant,2021-10-04,119471,7618,D01,IT,Pune,E008
+E142,Priya,Nair,F,Sales Manager,2023-07-21,48679,0,D07,Admin,Jaipur,E098
+E143,Arjun,Nair,F,Data Analyst,2023-04-07,89161,0,D05,Marketing,Bengaluru,E102
+E144,Priya,Gupta,M,Project Lead,2025-10-16,113971,1351,D01,IT,Chennai,E045
+E145,Komal,Patel,F,Project Lead,2019-04-13,64835,4096,D01,IT,Kolkata,E052
+E146,Neha,Yadav,M,Project Lead,2021-09-20,72957,0,D02,HR,Bengaluru,E170
+E147,Arjun,Chopra,M,Operations Officer,2020-10-11,42305,8992,D05,Marketing,Pune,E073
+E148,Sneha,Singh,M,Software Engineer,2018-07-15,118353,0,D05,Marketing,Lucknow,E141
+E149,Amit,Nair,F,Operations Officer,2013-07-03,84851,0,D07,Admin,Hyderabad,E043
+E150,Priya,Nair,M,Sales Manager,2015-05-01,38693,6239,D01,IT,Jaipur,E058
+E151,Arjun,Gupta,M,Admin Assistant,2023-08-01,74653,8384,D04,Sales,Hyderabad,E024
+E152,Anjali,Reddy,M,Project Lead,2024-11-19,73574,1790,D07,Admin,Pune,E096
+E153,Divya,Bansal,F,Accountant,2015-07-15,111328,0,D04,Sales,Chennai,E008
+E154,Sanjay,Singh,F,Admin Assistant,2011-11-20,104107,0,D05,Marketing,Pune,E172
+E155,Sneha,Pandey,M,HR Executive,2022-08-22,37270,8090,D03,Finance,Mumbai,E080
+E156,Rahul,Chopra,M,Software Engineer,2020-11-22,90284,0,D04,Sales,Patna,E066
+E157,Ravi,Mehta,M,Project Lead,2022-08-12,109117,0,D02,HR,Hyderabad,E090
+E158,Vikram,Joshi,F,Sales Manager,2012-03-28,101564,8247,D02,HR,Pune,E198
+E159,Arjun,Patel,F,Operations Officer,2015-10-28,105270,3841,D02,HR,Bengaluru,E007
+E160,Vikram,Mehta,F,Operations Officer,2014-08-18,76337,2619,D03,Finance,Lucknow,E037
+E161,Sanjay,Joshi,M,Accountant,2016-12-27,68648,0,D07,Admin,Kolkata,E090
+E162,Anjali,Joshi,M,Operations Officer,2013-10-14,69347,0,D03,Finance,Jaipur,E041
+E163,Komal,Yadav,M,Software Engineer,2019-03-04,113043,5750,D01,IT,Delhi,E089
+E164,Komal,Sharma,F,Admin Assistant,2024-05-19,58665,1218,D03,Finance,Kolkata,E120
+E165,Anjali,Verma,F,Software Engineer,2021-06-02,62276,0,D01,IT,Delhi,E177
+E166,Komal,Singh,M,IT Manager,2020-12-09,71383,1822,D04,Sales,Delhi,E018
+E167,Manish,Verma,M,IT Manager,2025-09-07,58526,0,D03,Finance,Bengaluru,E006
+E168,Priya,Yadav,F,IT Manager,2014-01-09,41977,0,D04,Sales,Chennai,E006
+E169,Ravi,Singh,M,Sales Manager,2024-03-11,76432,3014,D07,Admin,Lucknow,E197
+E170,Divya,Patel,M,Operations Officer,2024-06-05,58088,8167,D04,Sales,Delhi,E140
+E171,Pooja,Das,F,Admin Assistant,2011-07-21,76330,0,D03,Finance,Kolkata,E175
+E172,Anjali,Das,F,Software Engineer,2018-11-26,52427,4801,D01,IT,Hyderabad,E083
+E173,Ravi,Patel,M,Admin Assistant,2021-08-22,58984,1575,D06,Operations,Pune,E013
+E174,Komal,Bansal,F,Marketing Analyst,2010-09-21,108855,0,D04,Sales,Bengaluru,E196
+E175,Divya,Verma,F,HR Executive,2016-05-26,23252,5316,D01,IT,Kolkata,E069
+E176,Ravi,Mehta,F,Data Analyst,2025-10-31,118531,5684,D03,Finance,Bengaluru,E199
+E177,Sneha,Verma,F,Software Engineer,2010-04-10,31690,0,D01,IT,Pune,E079
+E178,Divya,Das,M,Accountant,2015-07-15,100877,0,D05,Marketing,Kolkata,E036
+E179,Ravi,Yadav,M,Marketing Analyst,2020-10-08,86518,0,D07,Admin,Lucknow,E041
+E180,Vikram,Joshi,F,Sales Manager,2025-07-15,86174,0,D04,Sales,Mumbai,E033
+E181,Sneha,Patel,F,Project Lead,2010-01-22,29345,0,D07,Admin,Patna,E145
+E182,Rahul,Kumar,M,Data Analyst,2014-12-01,33275,7689,D06,Operations,Patna,E024
+E183,Sumit,Patel,M,Software Engineer,2018-09-30,80370,4289,D03,Finance,Delhi,E107
+E184,Manish,Patel,F,Data Analyst,2017-10-13,29422,0,D03,Finance,Lucknow,E115
+E185,Sneha,Chopra,M,Software Engineer,2014-04-30,25343,7607,D03,Finance,Chennai,E037
+E186,Ravi,Chopra,M,Accountant,2014-05-10,100147,0,D03,Finance,Jaipur,E030
+E187,Manish,Das,F,Accountant,2018-02-28,111064,9917,D03,Finance,Hyderabad,E116
+E188,Manish,Kumar,F,Operations Officer,2015-12-22,114095,0,D05,Marketing,Mumbai,E089
+E189,Vikram,Bansal,M,HR Executive,2015-05-04,26200,0,D06,Operations,Kolkata,E162
+E190,Pooja,Gupta,M,IT Manager,2015-10-28,52967,3659,D07,Admin,Delhi,E029
+E191,Sumit,Kumar,M,Marketing Analyst,2019-08-21,85943,0,D05,Marketing,Lucknow,E162
+E192,Amit,Joshi,F,Project Lead,2023-05-29,87769,0,D03,Finance,Lucknow,E116
+E193,Ravi,Bansal,M,IT Manager,2023-06-10,31503,3590,D01,IT,Lucknow,E163
+E194,Sumit,Pandey,F,Software Engineer,2022-12-17,101214,0,D07,Admin,Pune,E106
+E195,Komal,Sharma,F,Data Analyst,2021-05-05,74331,0,D01,IT,Kolkata,E118
+E196,Sumit,Joshi,F,Data Analyst,2015-03-27,82117,0,D01,IT,Kolkata,E077
+E197,Sanjay,Sharma,F,Accountant,2024-04-13,62883,0,D06,Operations,Pune,E007
+E198,Arjun,Verma,M,IT Manager,2024-10-30,72101,4421,D02,HR,Hyderabad,E036
+E199,Neha,Yadav,F,HR Executive,2013-05-27,38337,6551,D03,Finance,Kolkata,E108
+E200,Rahul,Patel,F,Marketing Analyst,2020-03-14,36146,0,D04,Sales,Jaipur,E125
